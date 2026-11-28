@@ -1,0 +1,20 @@
+LUCKA AUTOLIKE - Etape 1
+========================
+Ce ZIP contient le CODE SOURCE du projet (pas un APK).
+Un APK doit etre compile une fois. Deux options :
+
+OPTION A - Sans ordinateur (GitHub Actions, gratuit)
+ 1. Creez un compte sur github.com (depuis le navigateur du telephone).
+ 2. Creez un depot (New repository), puis "Add file > Upload files"
+    et envoyez TOUT le contenu du dossier (dont le dossier .github).
+ 3. Onglet "Actions" > "Build APK" > "Run workflow".
+ 4. Au bout de 3-5 min, ouvrez l'execution terminee, telechargez
+    l'artefact "LuckaAutoLike-apk" (ZIP contenant app-debug.apk).
+ 5. Extrayez l'APK, ouvrez-le, autorisez "Sources inconnues", installez.
+
+OPTION B - Avec un PC
+ 1. Ouvrez le dossier dans Android Studio (Hedgehog ou plus recent).
+ 2. Build > Build APK(s), ou en terminal : gradle assembleDebug
+ 3. APK : app/build/outputs/apk/debug/app-debug.apk
+
+Resultat attendu : ecran sombre "Lucka AutoLike - etape 1 OK".
